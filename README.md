@@ -39,6 +39,6 @@ synent-task1-portfolio-kathelien-prisca-rajan-updated/
 
 Open `index.html` in a current browser. No server or package installation is needed.
 
-## Repository preparation
+## Repository
 
-Suggested public repository: `synent-task1-portfolio-kathelien-prisca-rajan-updated`. No repository has been created or published. A five-step outline for future, genuine commits is: `Create portfolio page structure`; `Add responsive portfolio styling`; `Add accessible mobile navigation`; `Add portfolio documentation`; `Capture reviewed responsive screenshots`. These are a plan only, not existing history.
+This project is published as a public GitHub repository: https://github.com/kathelien/synent-task1-portfolio-kathelien-prisca-rajan-updated. Its commit history records the actual additions of the portfolio page, styling, navigation, documentation, and screenshots.
